@@ -1,0 +1,2 @@
+unknown error: WebDriverError: Error attempting to start URI. Original error: Error: Starting: Intent { act=android.intent.action.VIEW dat=https://the-internet.herokuapp.com/... pkg=io.appium.android.apis }
+Error: Activity not started, unable to resolve Intent { act=android.intent.action.VIEW dat=https://the-internet.herokuapp.com/... flg=0x10000000 pkg=io.appium.android.apis } when running "url" with method "POST"

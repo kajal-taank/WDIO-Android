@@ -1,0 +1,1 @@
+invalid selector: WebDriverError: Could not parse selector expression `new UiSelector().new new UiSelector().text("Dog Names")`: UiSelector has no `new new UiSelector` method when running "element" with method "POST"
